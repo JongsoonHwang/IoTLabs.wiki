@@ -31,20 +31,36 @@ Environment 는 IoT Labs 개발에 필요한 공통 요소를 개발 합니다
  * 담당 : 이성민(toori67)
  * 진행상황 : 완료
 * MQTT Receiver 모듈 개발
+ * 담당 : 이성민(toori67)
+ * 진행상황 : 완료
 * MQTT Sender / Receiver 샘플 개발
+ * 담당 : (미정, 복수인원 가능)
 * MQTT 모듈 사용법 문서 작업
-
-#### 
+ * 담당 : (미정, 복수인원 가능)
 
 #### MySQL 저장 구성
 
 * MySQL 공용 서버 구축
+ * 담당 : 김종광(jongkwang)
+ * 진행상황 : 0%
 * IoT Labs - DB Table 설계
+ * 담당 : 김종광(jongkwang)
+ * 진행상황 : 0%
 * MyBatis 개발 환경 구성
+ * 담당 : 김종광(jongkwang)
+ * 진행상황 : 0%
 * MyBatis 를 이용한 CRUD 모듈 개발
+ * 담당 : 김종광(jongkwang)
+ * 진행상황 : 0%
 * MyBatis 기본 사용 샘플 개발
+ * 담당 : 김종광(jongkwang)
+ * 진행상황 : 0%
 * MyBatis 기본 사용 샘플 메뉴얼 개발
+ * 담당 : 김종광(jongkwang)
+ * 진행상황 : 0%
 * MQTT 통신 데이터와 연동하여 DB 저장/조회 모듈 개발
+ * 담당 : 김종광(jongkwang), 이성민(toori67)
+ * 진행상황 : 0%
 
 ----
 
