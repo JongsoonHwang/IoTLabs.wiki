@@ -4,6 +4,8 @@
 
 * 사례조사(Case Research) - [IoT 관련 라이브러리와 프로젝트등의 리서치](https://github.com/jongkwang/IoTLabs/wiki/Case-Research---%EC%82%AC%EB%A1%80%EC%A1%B0%EC%82%AC)
 * 통신 프로토콜 - [사물인터넷 프로토콜 정리](https://github.com/jongkwang/IoTLabs/wiki/%ED%86%B5%EC%8B%A0---%EC%82%AC%EB%AC%BC%EC%9D%B8%ED%84%B0%EB%84%B7-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C-%EC%A0%95%EB%A6%AC)
+* IoT Labs Issue List - [2016.09 Issue List](https://github.com/jongkwang/IoTLabs/wiki/IoT-Labs---2016.09-Issue-List)
+
 
 ## 회의록
 
