@@ -17,12 +17,19 @@ Environment 는 IoT Labs 개발에 필요한 공통 요소를 개발 합니다
 #### Build 환경 구성 with Gradle
 
 * Gradle 환경 설정
+ * 담당 : 이성민(toori67)
+ * 진행상황 : 완료
 * Build 환경 구성 메뉴얼 작업
+ * 담당 : (미정, 복수인원 가능)
 
 #### MQTT 통신 환경 구성 with Mosquitto
 
 * Mosquitto 개발 환경 구성 (Gradle 이용)
+ * 담당 : 이성민(toori67)
+ * 진행상황 : 완료
 * MQTT Sender 모듈 개발
+ * 담당 : 이성민(toori67)
+ * 진행상황 : 완료
 * MQTT Receiver 모듈 개발
 * MQTT Sender / Receiver 샘플 개발
 * MQTT 모듈 사용법 문서 작업
