@@ -1,8 +1,14 @@
 # IoT Labs - Issue List
 @(_Open Frontier)[IoT Labs]
 
-> 작업 목록을 Issue List 라고 많이들 부릅니다.
+> 작업 목록을 Issue List 라고 많이들 부릅니다.  
 > 이 문서의 Issue 는 작업을 주로 뜻합니다.
+
+.
+
+> 이곳의 상세작업 목록을 받으신분은  
+> Github Issue 에 등록후 작업 해 주세요. (이미 완료된 것도 등록해서 기록을 남깁니다)  
+> * Github Issue : https://github.com/jongkwang/IoTLabs/issues
 
 ----
 
